@@ -1,0 +1,1 @@
+<img src="{{ asset('images/telkom_akses.png') }}" alt="Logo" class="h-6 w-auto">
